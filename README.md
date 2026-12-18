@@ -1,5 +1,7 @@
 # 整数乘法成本核验：快速筛选何时省时
 
+[相关上游项目（固定版本）](https://github.com/SHIN09-git/integer-mult-bounds/blob/0b1cccf86e2f5132ed286a26ef0a681a495740ea/README.md)是整数乘法界的社区研究；本仓只核验历史成本账单的筛选/回退流程，不是上游项目的替代或新的指数结果。
+
 **JIN HANZHE · Independent Researcher, Chongqing, China**  
 正式版本 1.0.0 · 研究日期 2026-10-15 · 发布日期 2026-10-22  
 [English](README.en.md) · [中文研究说明](docs/中文研究说明.md) · [复现入口](REPRODUCING.md) · [验证记录](VALIDATION.md) · [引用](CITATION.cff)
