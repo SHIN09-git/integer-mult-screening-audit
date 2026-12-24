@@ -1,5 +1,7 @@
 # Integer-multiplication pricing: when does screening save time?
 
+[Related upstream project (fixed snapshot)](https://github.com/SHIN09-git/integer-mult-bounds/blob/0b1cccf86e2f5132ed286a26ef0a681a495740ea/README.md) documents the community work on integer-multiplication bounds. This repository audits screening and exact fallback for the historical cost ledger; it is not a new exponent result or a replacement for that project.
+
 JIN HANZHE · Independent Researcher, Chongqing, China  
 Release 1.0.0 · Research 2026-10-15 · Released 2026-10-22  
 [中文](README.md) · [Reproduction](REPRODUCING.md) · [Detailed study](study/README.md)
