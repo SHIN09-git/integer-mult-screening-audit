@@ -1,9 +1,11 @@
 # Integer-multiplication pricing: when does screening save time?
 
+> **[Source release v1.0.1](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.1) · Licensing only.** [MITNC-1.1](LICENSE) applies to the [listed original contributions](LICENSING.md). Earlier grants and research results are unchanged.
+
 [Related upstream project (fixed snapshot)](https://github.com/SHIN09-git/integer-mult-bounds/blob/0b1cccf86e2f5132ed286a26ef0a681a495740ea/README.md) documents the community work on integer-multiplication bounds. This repository audits screening and exact fallback for the historical cost ledger; it is not a new exponent result or a replacement for that project.
 
 JIN HANZHE · Independent Researcher, Chongqing, China  
-Release 1.0.0 · Research 2026-10-15 · Released 2026-10-22  
+Research release 1.0.0 · Research 2026-10-15 · Released 2026-10-22  
 [中文](README.md) · [Reproduction](REPRODUCING.md) · [Detailed study](study/README.md)
 
 This is a reproducible screening-and-fallback experiment on one complete reported pricing invoice. It applies Aaron Wang / navinor's quadratic bounds from PR #1669 to the fixed old PR #2260 invoice. A higher target from PR #2284 is used without substituting or rejecting PR #2284's improved construction.
@@ -30,7 +32,7 @@ The default command validates integrity, recalculates historical timing summarie
 
 The safe gate exits early only on a certified rejection; surviving and inconclusive cases run both exact engines. An accepted moment does not establish physical realization, precision, arbitrary-size compilation, or a complete multiplication theorem. A single invoice and a post hoc higher threshold do not estimate savings across a representative search.
 
-The retained experiment uses Apache-2.0. Original source notices remain in the package; new release code and documentation use the same license. See [LICENSING.md](LICENSING.md), [NOTICE](NOTICE), and [CITATION.cff](CITATION.cff).
+The retained experiment and upstream materials keep [Apache-2.0](LICENSE-Apache-2.0.txt) and their original notices. The listed author-controlled reproduction code and documentation are offered under [MITNC-1.1](LICENSE). See [LICENSING.md](LICENSING.md), [NOTICE](NOTICE), and [CITATION.cff](CITATION.cff).
 
-Author/contact: JIN HANZHE, jinhanzhe09@gmail.com. OpenAI Codex assisted this work and is not an author. Independent human verification and peer review are not claimed. Repository: [SHIN09-git/integer-mult-screening-audit](https://github.com/SHIN09-git/integer-mult-screening-audit). Release: [v1.0.0](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.0).
+Author/contact: JIN HANZHE, jinhanzhe09@gmail.com. OpenAI Codex assisted this work and is not an author. Independent human verification and peer review are not claimed. Repository: [SHIN09-git/integer-mult-screening-audit](https://github.com/SHIN09-git/integer-mult-screening-audit). Research release: [v1.0.0](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.0).
 

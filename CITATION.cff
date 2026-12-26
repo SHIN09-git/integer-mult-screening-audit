@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "Please cite this release and the pinned upstream contributions."
 type: software
 title: "Integer-multiplication pricing: quadratic screening and exact fallback audit"
-version: "1.0.0"
-date-released: "2026-10-22"
+version: "1.0.1"
+date-released: "2026-12-27"
 repository-code: "https://github.com/SHIN09-git/integer-mult-screening-audit"
-url: "https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.0"
+url: "https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.1"
 authors:
   - family-names: JIN
     given-names: HANZHE
     affiliation: "Independent Researcher, Chongqing, China"
     email: jinhanzhe09@gmail.com
-license: Apache-2.0
+license-url: "https://github.com/SHIN09-git/integer-mult-screening-audit/blob/v1.0.1/LICENSING.md"
 abstract: >
   A retrospective, source-bound pricing experiment on one fixed integer-multiplication
   construction invoice. Compares certified quadratic screens with two exact evaluators

@@ -1,5 +1,6 @@
 """Recalculate timing summaries independently with the Python standard library.
-Copyright 2026 JIN HANZHE. Licensed under Apache-2.0; see LICENSE.
+Copyright 2026 JIN HANZHE. MITNC-1.1 for this edition (LICENSING.md).
+Previous Apache-2.0 grants remain in place (LICENSE-Apache-2.0.txt).
 """
 from __future__ import annotations
 import ast

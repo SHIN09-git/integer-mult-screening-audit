@@ -1,9 +1,11 @@
 # 整数乘法成本核验：快速筛选何时省时
 
+> **[仓库版 v1.0.1](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.1) · 仅变更许可**　[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。此前的授权和研究结果均不变。
+
 [相关上游项目（固定版本）](https://github.com/SHIN09-git/integer-mult-bounds/blob/0b1cccf86e2f5132ed286a26ef0a681a495740ea/README.md)是整数乘法界的社区研究；本仓只核验历史成本账单的筛选/回退流程，不是上游项目的替代或新的指数结果。
 
 **JIN HANZHE · Independent Researcher, Chongqing, China**  
-正式版本 1.0.0 · 研究日期 2026-10-15 · 发布日期 2026-10-22  
+原研究版 1.0.0 · 研究日期 2026-10-15 · 发布日期 2026-10-22  
 [English](README.en.md) · [中文研究说明](docs/中文研究说明.md) · [复现入口](REPRODUCING.md) · [验证记录](VALIDATION.md) · [引用](CITATION.cff)
 
 本项目研究一个具体问题：在整数乘法构造的成本核验中，先做便宜的严格筛选，是否比直接完成精确计算更省时？
@@ -58,7 +60,7 @@ python reproduce.py
 - [study/](study/README.md)：保留的研究实现、固定输入、精确结果、原始计时及上游说明。
 - [provenance/](provenance/PUBLIC_CHANGES.md)：原始文件散列、三项公开整理变更及来源核查。
 - [AUTHORSHIP.md](AUTHORSHIP.md)、[NOTICE](NOTICE)：JIN HANZHE 署名、AI 使用及前人贡献。
-- [LICENSING.md](LICENSING.md)：沿用 Apache-2.0，完整条款见 [LICENSE](LICENSE)。
+- [许可范围](LICENSING.md)列明本版采用 [MITNC-1.1](LICENSE) 的自有复现程序和说明。`study/` 和上游材料沿用 [Apache-2.0](LICENSE-Apache-2.0.txt)，保留原有署名及 [NOTICE](NOTICE)。
 
-来源检查、研究分析、起草和公开整理使用了 OpenAI Codex。没有声称独立人工复核、同行评审或证明助手已完成整个整数乘法定理验证。公共仓库为 [SHIN09-git/integer-mult-screening-audit](https://github.com/SHIN09-git/integer-mult-screening-audit)，发布包见 [v1.0.0](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.0)。
+来源检查、研究分析、起草和公开整理使用了 OpenAI Codex。没有声称独立人工复核、同行评审或证明助手已完成整个整数乘法定理验证。公共仓库为 [SHIN09-git/integer-mult-screening-audit](https://github.com/SHIN09-git/integer-mult-screening-audit)，原研究包见 [v1.0.0](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.0)。
 
