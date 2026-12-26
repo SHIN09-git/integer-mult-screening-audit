@@ -30,7 +30,7 @@ The default command validates integrity, recalculates historical timing summarie
 
 The safe gate exits early only on a certified rejection; surviving and inconclusive cases run both exact engines. An accepted moment does not establish physical realization, precision, arbitrary-size compilation, or a complete multiplication theorem. A single invoice and a post hoc higher threshold do not estimate savings across a representative search.
 
-The retained experiment uses Apache-2.0. Original source notices remain in the package; new release code and documentation use the same license. See [LICENSING.md](LICENSING.md), [NOTICE](NOTICE), and [CITATION.cff](CITATION.cff).
+The retained experiment and upstream materials keep [Apache-2.0](LICENSE-Apache-2.0.txt) and their original notices. The listed author-controlled reproduction code and documentation are offered under [MITNC-1.1](LICENSE). See [LICENSING.md](LICENSING.md), [NOTICE](NOTICE), and [CITATION.cff](CITATION.cff).
 
 Author/contact: JIN HANZHE, jinhanzhe09@gmail.com. OpenAI Codex assisted this work and is not an author. Independent human verification and peer review are not claimed. Repository: [SHIN09-git/integer-mult-screening-audit](https://github.com/SHIN09-git/integer-mult-screening-audit). Release: [v1.0.0](https://github.com/SHIN09-git/integer-mult-screening-audit/releases/tag/v1.0.0).
 
